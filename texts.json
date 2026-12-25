@@ -1,0 +1,60 @@
+{
+  // Texts of DiceKingdoms Speed-up: English is needed, other languages fall back to it. Languages: en, de, fr, ru, uk, zh-CN.
+  // A file <DllName>.texts.json next to the DLL wins line by line. rule./group. translate lobby rules (ModCore); log.* go into the game's log in the host's language.
+  "group.speedup.title": { "en": "Speed-up", "de": "Beschleunigung", "fr": "Accélération", "ru": "Ускорение", "uk": "Прискорення", "zh-CN": "加速" },
+  "rule.speedup.on.title": { "en": "Speed-up", "de": "Beschleunigung", "fr": "Accélération", "ru": "Ускорение", "uk": "Прискорення", "zh-CN": "加速" },
+  "rule.speedup.on.description": {
+    "en": "The players can vote to make the game run faster (every timer, the disasters and the fights): one automatic vote (at turn 20 unless changed), and the host can start a vote at any time (once every 2 turns). Off when a player does not have it.",
+    "de": "Die Spieler können abstimmen, damit das Spiel schneller läuft (alle Timer, die Katastrophen und die Kämpfe): eine automatische Abstimmung (in Runde 20, wenn nicht geändert), und der Host kann jederzeit eine Abstimmung starten (einmal alle 2 Runden). Aus, wenn ein Spieler es nicht hat.",
+    "fr": "Les joueurs peuvent voter pour accélérer la partie (tous les minuteurs, les catastrophes et les combats) : un vote automatique (au tour 20 sauf réglage contraire), et l'hôte peut lancer un vote à tout moment (une fois tous les 2 tours). Désactivé si un joueur ne l'a pas.",
+    "ru": "Игроки могут проголосовать за ускорение игры (все таймеры, бедствия и бои): одно автоматическое голосование (на 20-м ходу, если не изменено), и хост может начать голосование в любое время (раз в 2 хода). Выключено, если у кого-то из игроков его нет.",
+    "uk": "Гравці можуть проголосувати за прискорення гри (усі таймери, лиха та бої): одне автоматичне голосування (на 20-му ході, якщо не змінено), і хост може почати голосування будь-коли (раз на 2 ходи). Вимкнено, якщо в когось із гравців його немає.",
+    "zh-CN": "玩家可以投票让游戏加速（所有计时器、灾难和战斗）：一次自动投票（默认第 20 回合），房主也可以随时发起投票（每 2 回合一次）。若有玩家没有此功能则关闭。"
+  },
+  "rule.speedup.autoTurn.title": { "en": "Automatic vote at turn", "de": "Automatische Abstimmung in Runde", "fr": "Vote automatique au tour", "ru": "Автоголосование на ходу", "uk": "Автоголосування на ході", "zh-CN": "自动投票回合" },
+  "rule.speedup.autoTurn.description": { "en": "The turn at which the players vote automatically.", "de": "Die Runde, in der die Spieler automatisch abstimmen.", "fr": "Le tour où les joueurs votent automatiquement.", "ru": "Ход, на котором игроки голосуют автоматически.", "uk": "Хід, на якому гравці голосують автоматично.", "zh-CN": "玩家自动投票的回合。" },
+  "rule.speedup.factor.title": { "en": "Speed (x)", "de": "Tempo (x)", "fr": "Vitesse (x)", "ru": "Скорость (x)", "uk": "Швидкість (x)", "zh-CN": "速度（倍）" },
+  "rule.speedup.factor.description": { "en": "How many times faster the game runs once a vote passed.", "de": "Wie viel schneller das Spiel läuft, wenn eine Abstimmung angenommen wurde.", "fr": "Combien de fois plus vite la partie tourne une fois un vote accepté.", "ru": "Во сколько раз быстрее идёт игра после принятого голосования.", "uk": "У скільки разів швидше йде гра після ухваленого голосування.", "zh-CN": "投票通过后游戏加快的倍数。" },
+
+  "button.tooltip": { "en": "Game speed (now x{0})", "de": "Spieltempo (jetzt x{0})", "fr": "Vitesse de jeu (actuellement x{0})", "ru": "Скорость игры (сейчас x{0})", "uk": "Швидкість гри (зараз x{0})", "zh-CN": "游戏速度（当前 x{0}）" },
+  "window.title": { "en": "Game speed", "de": "Spieltempo", "fr": "Vitesse de jeu", "ru": "Скорость игры", "uk": "Швидкість гри", "zh-CN": "游戏速度" },
+  "window.now": { "en": "The game runs at x{0}.", "de": "Das Spiel läuft mit x{0}.", "fr": "La partie tourne à x{0}.", "ru": "Игра идёт со скоростью x{0}.", "uk": "Гра йде зі швидкістю x{0}.", "zh-CN": "游戏当前速度为 x{0}。" },
+  "window.questionFaster": { "en": "Should the game run at x{0}?", "de": "Soll das Spiel mit x{0} laufen?", "fr": "La partie doit-elle tourner à x{0} ?", "ru": "Ускорить игру до x{0}?", "uk": "Прискорити гру до x{0}?", "zh-CN": "是否让游戏以 x{0} 速度运行？" },
+  "window.questionNormal": { "en": "Back to normal speed (x1)?", "de": "Zurück zum normalen Tempo (x1)?", "fr": "Revenir à la vitesse normale (x1) ?", "ru": "Вернуть обычную скорость (x1)?", "uk": "Повернути звичайну швидкість (x1)?", "zh-CN": "恢复正常速度（x1）？" },
+  "window.byTurn": { "en": "The vote of turn {0}.", "de": "Die Abstimmung von Runde {0}.", "fr": "Le vote du tour {0}.", "ru": "Голосование {0}-го хода.", "uk": "Голосування {0}-го ходу.", "zh-CN": "第 {0} 回合的投票。" },
+  "window.byHost": { "en": "{0} started this vote.", "de": "{0} hat diese Abstimmung gestartet.", "fr": "{0} a lancé ce vote.", "ru": "{0} начал(а) это голосование.", "uk": "{0} почав(ла) це голосування.", "zh-CN": "{0} 发起了这次投票。" },
+  "window.set": { "en": "{0} set the game speed to x{1}.", "de": "{0} hat das Spieltempo auf x{1} gesetzt.", "fr": "{0} a réglé la vitesse de jeu sur x{1}.", "ru": "{0} установил(а) скорость игры x{1}.", "uk": "{0} встановив(ла) швидкість гри x{1}.", "zh-CN": "{0} 将游戏速度设为 x{1}。" },
+  "log.set": { "en": "The host set the game speed to x{0}.", "de": "Der Host hat das Spieltempo auf x{0} gesetzt.", "fr": "L'hôte a réglé la vitesse de jeu sur x{0}.", "ru": "Хост установил скорость игры x{0}.", "uk": "Хост встановив швидкість гри x{0}.", "zh-CN": "房主将游戏速度设为 x{0}。" },
+  "window.yes": { "en": "Yes", "de": "Ja", "fr": "Oui", "ru": "Да", "uk": "Так", "zh-CN": "是" },
+  "window.no": { "en": "No", "de": "Nein", "fr": "Non", "ru": "Нет", "uk": "Ні", "zh-CN": "否" },
+  "window.votedYes": { "en": "You voted yes.", "de": "Du hast mit Ja gestimmt.", "fr": "Vous avez voté oui.", "ru": "Вы проголосовали «да».", "uk": "Ви проголосували «так».", "zh-CN": "你投了赞成票。" },
+  "window.votedNo": { "en": "You voted no.", "de": "Du hast mit Nein gestimmt.", "fr": "Vous avez voté non.", "ru": "Вы проголосовали «нет».", "uk": "Ви проголосували «ні».", "zh-CN": "你投了反对票。" },
+  "window.watch": { "en": "The players are voting.", "de": "Die Spieler stimmen ab.", "fr": "Les joueurs votent.", "ru": "Игроки голосуют.", "uk": "Гравці голосують.", "zh-CN": "玩家正在投票。" },
+  "window.left": { "en": "{0} s left", "de": "Noch {0} s", "fr": "{0} s restantes", "ru": "Осталось {0} с", "uk": "Залишилося {0} с", "zh-CN": "剩余 {0} 秒" },
+  "window.tally": { "en": "Yes: {0}, no: {1} (of {2})", "de": "Ja: {0}, Nein: {1} (von {2})", "fr": "Oui : {0}, non : {1} (sur {2})", "ru": "Да: {0}, нет: {1} (из {2})", "uk": "Так: {0}, ні: {1} (з {2})", "zh-CN": "赞成：{0}，反对：{1}（共 {2}）" },
+  "window.passed": { "en": "Passed ({0} of {1} said yes): the game runs at x{2} from now on.", "de": "Angenommen ({0} von {1} mit Ja): das Spiel läuft ab jetzt mit x{2}.", "fr": "Accepté ({0} sur {1} ont dit oui) : la partie tourne désormais à x{2}.", "ru": "Принято ({0} из {1} за): теперь игра идёт со скоростью x{2}.", "uk": "Ухвалено ({0} з {1} за): тепер гра йде зі швидкістю x{2}.", "zh-CN": "已通过（{1} 人中 {0} 人赞成）：游戏从现在起以 x{2} 速度运行。" },
+  "window.passedNormal": { "en": "Passed ({0} of {1} said yes): the game runs at normal speed again.", "de": "Angenommen ({0} von {1} mit Ja): das Spiel läuft wieder im normalen Tempo.", "fr": "Accepté ({0} sur {1} ont dit oui) : la partie tourne de nouveau à vitesse normale.", "ru": "Принято ({0} из {1} за): игра снова идёт с обычной скоростью.", "uk": "Ухвалено ({0} з {1} за): гра знову йде зі звичайною швидкістю.", "zh-CN": "已通过（{1} 人中 {0} 人赞成）：游戏恢复正常速度。" },
+  "window.failed": { "en": "Not passed ({0} yes, {1} no).", "de": "Nicht angenommen ({0} Ja, {1} Nein).", "fr": "Refusé ({0} oui, {1} non).", "ru": "Не принято ({0} за, {1} против).", "uk": "Не ухвалено ({0} за, {1} проти).", "zh-CN": "未通过（{0} 赞成，{1} 反对）。" },
+  "window.start": { "en": "Start a vote", "de": "Abstimmung starten", "fr": "Lancer un vote", "ru": "Начать голосование", "uk": "Почати голосування", "zh-CN": "发起投票" },
+  "window.startFaster": { "en": "Vote for x{0}", "de": "Abstimmung für x{0}", "fr": "Voter pour x{0}", "ru": "Голосовать за x{0}", "uk": "Голосувати за x{0}", "zh-CN": "投票改为 x{0}" },
+  "window.startNormal": { "en": "Vote for normal speed", "de": "Abstimmung für normales Tempo", "fr": "Voter pour la vitesse normale", "ru": "Голосовать за обычную скорость", "uk": "Голосувати за звичайну швидкість", "zh-CN": "投票恢复正常速度" },
+  "window.hostOnly": { "en": "Only the host can start a vote.", "de": "Nur der Host kann eine Abstimmung starten.", "fr": "Seul l'hôte peut lancer un vote.", "ru": "Начать голосование может только хост.", "uk": "Почати голосування може лише хост.", "zh-CN": "只有房主可以发起投票。" },
+  "window.busy": { "en": "A vote is running.", "de": "Eine Abstimmung läuft.", "fr": "Un vote est en cours.", "ru": "Голосование уже идёт.", "uk": "Голосування вже триває.", "zh-CN": "投票正在进行。" },
+  "window.cooldown": { "en": "The next vote can start in turn {0}.", "de": "Die nächste Abstimmung kann in Runde {0} starten.", "fr": "Le prochain vote pourra être lancé au tour {0}.", "ru": "Следующее голосование можно начать на {0}-м ходу.", "uk": "Наступне голосування можна почати на {0}-му ході.", "zh-CN": "下一次投票可在第 {0} 回合发起。" },
+  "window.factorOne": { "en": "The lobby set the speed to x1.", "de": "Die Lobby hat das Tempo auf x1 gesetzt.", "fr": "Le salon a réglé la vitesse sur x1.", "ru": "В лобби выбрана скорость x1.", "uk": "У лобі вибрано швидкість x1.", "zh-CN": "大厅将速度设为 x1。" },
+  "window.off": { "en": "Speed-up is off in this match.", "de": "Die Beschleunigung ist in diesem Spiel aus.", "fr": "L'accélération est désactivée dans cette partie.", "ru": "Ускорение в этом матче выключено.", "uk": "Прискорення в цьому матчі вимкнено.", "zh-CN": "本局未开启加速。" },
+  "window.help": {
+    "en": "Every player votes; more than half must say yes. There is one vote at turn {0}; the host can start one every {1} turns.",
+    "de": "Jeder Spieler stimmt ab; mehr als die Hälfte muss Ja sagen. In Runde {0} gibt es eine Abstimmung; der Host kann alle {1} Runden eine starten.",
+    "fr": "Chaque joueur vote ; plus de la moitié doit dire oui. Il y a un vote au tour {0} ; l'hôte peut en lancer un tous les {1} tours.",
+    "ru": "Голосует каждый игрок; нужно больше половины голосов «да». На {0}-м ходу проходит одно голосование; хост может начинать его раз в {1} хода.",
+    "uk": "Голосує кожен гравець; потрібно більше половини голосів «так». На {0}-му ході відбувається одне голосування; хост може починати його раз на {1} ходи.",
+    "zh-CN": "每位玩家都参与投票，需超过半数赞成。第 {0} 回合会进行一次投票；房主每 {1} 回合可发起一次。"
+  },
+
+  "log.vote": { "en": "Vote: should the game run at x{0}?", "de": "Abstimmung: soll das Spiel mit x{0} laufen?", "fr": "Vote : la partie doit-elle tourner à x{0} ?", "ru": "Голосование: ускорить игру до x{0}?", "uk": "Голосування: прискорити гру до x{0}?", "zh-CN": "投票：是否让游戏以 x{0} 速度运行？" },
+  "log.voteNormal": { "en": "Vote: back to normal speed?", "de": "Abstimmung: zurück zum normalen Tempo?", "fr": "Vote : revenir à la vitesse normale ?", "ru": "Голосование: вернуть обычную скорость?", "uk": "Голосування: повернути звичайну швидкість?", "zh-CN": "投票：恢复正常速度？" },
+  "log.passed": { "en": "The game now runs at x{0}.", "de": "Das Spiel läuft jetzt mit x{0}.", "fr": "La partie tourne maintenant à x{0}.", "ru": "Теперь игра идёт со скоростью x{0}.", "uk": "Тепер гра йде зі швидкістю x{0}.", "zh-CN": "游戏现在以 x{0} 速度运行。" },
+  "log.passedNormal": { "en": "The game runs at normal speed again.", "de": "Das Spiel läuft wieder im normalen Tempo.", "fr": "La partie tourne de nouveau à vitesse normale.", "ru": "Игра снова идёт с обычной скоростью.", "uk": "Гра знову йде зі звичайною швидкістю.", "zh-CN": "游戏已恢复正常速度。" },
+  "log.failed": { "en": "The speed vote did not pass ({0} yes, {1} no).", "de": "Die Tempo-Abstimmung wurde nicht angenommen ({0} Ja, {1} Nein).", "fr": "Le vote de vitesse est refusé ({0} oui, {1} non).", "ru": "Голосование за скорость не прошло ({0} за, {1} против).", "uk": "Голосування за швидкість не пройшло ({0} за, {1} проти).", "zh-CN": "速度投票未通过（{0} 赞成，{1} 反对）。" }
+}
